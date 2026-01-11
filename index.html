@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Intelligent Codebase Explorer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>🧠 Intelligent Codebase Explorer</h1>
+  <div>
+    <button id="exportBtn">⬇ Export Docs</button>
+    <button id="themeToggle">🌙</button>
+  </div>
+</header>
+
+<input type="text" id="search" placeholder="Search files or folders..." />
+
+<section class="stats">
+  <span>Files: <b id="fileCount"></b></span>
+  <span>Folders: <b id="folderCount"></b></span>
+</section>
+
+<div class="container">
+  <aside class="sidebar">
+    <h3>Project Structure</h3>
+    <ul id="folderTree"></ul>
+  </aside>
+
+  <main class="content">
+    <h3 id="fileTitle">Select a file</h3>
+
+    <div class="tabs">
+      <button onclick="showTab('desc')">Description</button>
+      <button onclick="showTab('flow')">Execution Flow</button>
+      <button onclick="showTab('deps')">Dependencies</button>
+      <button onclick="showTab('md')">Markdown</button>
+    </div>
+
+    <pre id="desc" class="tab"></pre>
+    <pre id="flow" class="tab hidden"></pre>
+    <pre id="deps" class="tab hidden"></pre>
+    <div id="md" class="tab hidden"></div>
+  </main>
+</div>
+
+<script src="data.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

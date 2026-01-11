@@ -1,0 +1,89 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f6fa;
+}
+
+header {
+  background: #1e3a8a;
+  color: white;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.container {
+  display: flex;
+  height: calc(100vh - 160px);
+}
+
+.sidebar {
+  width: 30%;
+  background: white;
+  padding: 20px;
+  overflow-y: auto;
+  border-right: 1px solid #ddd;
+}
+
+.content {
+  width: 70%;
+  padding: 20px;
+  overflow-y: auto;
+}
+
+li {
+  cursor: pointer;
+  padding: 5px;
+}
+
+li:hover {
+  background: #e0e7ff;
+}
+
+.stats {
+  display: flex;
+  gap: 20px;
+  padding: 10px;
+  justify-content: center;
+  background: #e5e7eb;
+}
+
+.tabs button {
+  margin-right: 10px;
+  padding: 6px 12px;
+}
+
+.tab {
+  background: #111;
+  color: #0f0;
+  padding: 15px;
+  margin-top: 10px;
+  border-radius: 6px;
+}
+
+.hidden {
+  display: none;
+}
+
+#md {
+  background: white;
+  color: black;
+  padding: 15px;
+  border-radius: 6px;
+}
+
+/* Dark Mode */
+.dark {
+  background: #020617;
+  color: #e5e7eb;
+}
+
+.dark .sidebar,
+.dark .content {
+  background: #020617;
+}
+
+.dark .tab {
+  background: #000;
+}
