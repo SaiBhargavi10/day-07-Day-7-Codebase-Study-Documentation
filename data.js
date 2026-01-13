@@ -10,7 +10,7 @@ const projectData = {
     deps: "None"
   },
   "script.js": {
-    desc: "Controls rendering, search, tabs, and interactions.",
+    desc: "Controls rendering, search, tabs, shortcuts, and export.",
     flow: "Runs after DOM load",
     deps: "data.js"
   },
@@ -18,7 +18,7 @@ const projectData = {
     desc: "Project documentation in Markdown.",
     flow: "Viewed by developers",
     deps: "None",
-    markdown: "# Codebase Explorer\n\nThis project helps developers understand unfamiliar repositories."
+    markdown: "# Codebase Explorer\n\nThis tool helps developers understand unfamiliar repositories."
   },
   "src/": {
     "app.js": {

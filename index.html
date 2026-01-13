@@ -1,9 +1,9 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
+  <meta charset="UTF-8" />
   <title>Intelligent Codebase Explorer</title>
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
 
@@ -15,7 +15,7 @@
   </div>
 </header>
 
-<input type="text" id="search" placeholder="Search files or folders..." />
+<input type="text" id="search" placeholder="Search files or folders... (Press /)" />
 
 <section class="stats">
   <span>Files: <b id="fileCount"></b></span>
@@ -30,6 +30,8 @@
 
   <main class="content">
     <h3 id="fileTitle">Select a file</h3>
+    <p id="breadcrumb"></p>
+    <div id="metrics"></div>
 
     <div class="tabs">
       <button onclick="showTab('desc')">Description</button>
